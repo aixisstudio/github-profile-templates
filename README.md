@@ -1,99 +1,43 @@
-# Github Profile Templates
+**English** | [Francais](README.fr.md) | [Espanol](README.es.md) | [Chinese](README.zh-CN.md) | [Japanese](README.ja.md) | [Russian](README.ru.md)
 
-**English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+# GitHub Profile Templates
 
-Profile README templates — pick one, make it yours
+Eight complete, ready-to-copy profile README templates in [`templates/`](templates/). Replace every `{{PLACEHOLDER}}`, delete what you do not need, ship.
 
-## 🎨 Profile README templates — pick one, make it yours
+## How to use
 
-Your profile README (`username/username` repo) is your GitHub business card. These templates are battle-tested patterns — copy the structure, fill in your content.
+1. Create a **public repository named exactly your username** (`USERNAME/USERNAME`).
+2. Copy the template content into its `README.md`.
+3. Replace `{{PLACEHOLDERS}}` (search for `{{`).
+4. Commit. It appears at the top of your profile.
 
-## 📁 The collection
+| Template | Best for | Character |
+|----------|----------|-----------|
+| [minimal](templates/minimal.md) | anyone; the safe default | five lines, zero dependencies |
+| [stats-heavy](templates/stats-heavy.md) | active contributors | cards, streak and snake (see warning) |
+| [project-showcase](templates/project-showcase.md) | builders with 3 strong projects | table of work |
+| [security-researcher](templates/security-researcher.md) | security people | disclosure contact, focus areas |
+| [student](templates/student.md) | learners | learning log, what you look for |
+| [freelancer](templates/freelancer.md) | consultants | services, outcomes, booking link |
+| [ascii-art](templates/ascii-art.md) | terminal aesthetic | pure text, cannot break |
+| [open-source-maintainer](templates/open-source-maintainer.md) | project owners | health badges, contribution path |
 
-### 🟢 Minimal — "less is more"
+## What makes a profile work
 
-```markdown
-### Hi, I'm Name 👋
-Building [project](link) — one-line pitch.
-📍 City · 🌐 site.dev · 📫 me@mail.com
-```
+1. **First line states what you do and for whom.** Visitors decide in five seconds.
+2. **Link your best proof**, not everything. Three projects beat thirty.
+3. **Give a reason to contact you** and the easiest way to do it.
+4. **Avoid fragile widgets.** Third-party stat cards break. The ascii-art and minimal templates have zero external dependencies; see [animated-readme](https://github.com/aixisstudio/animated-readme) for the reliable techniques.
+5. **Pin your best repositories** (Customize your pins on your profile). That is manual; it is the highest-impact thing outside the README.
+6. **Update it.** A profile from 2022 reads as abandoned.
 
-### 🧑‍💻 Engineer — "stats forward"
+## Customization checklist
 
-```markdown
-## Name — @handle
-![Stats](https://github-readme-stats.vercel.app/api?username=YOU&show_icons=true)
-![Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOU&layout=compact)
-```
+- [ ] No placeholder left (`grep "{{" README.md`)
+- [ ] Every link opens
+- [ ] Works in dark mode and light mode
+- [ ] Reads fine with images blocked
 
-### 🏷️ Badges wall — "color coded"
+## Related from aiXis Studio
 
-```markdown
-![python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-```
-
-### 🌐 Multilingual — "world ready"
-
-```markdown
-**English** | [Français](README.fr.md) | [中文](README.zh.md)
-
-## Hi! I'm building **X** — tagline.
-```
-
-## 🧩 Building blocks
-
-| Widget | URL |
-|---|---|
-| Stats cards | github-readme-stats.vercel.app |
-| Typing SVG | readme-typing-svg.demolab.com |
-| Streak stats | streak-stats.demolab.com |
-| Skill icons | skillicons.dev |
-| Snake animation | github-contribution-grid-snake |
-
-## 💡 Pro tips
-
-- Keep it under ~30 lines — nobody scrolls
-- One strong project link > five weak ones
-- Pin your best 6 repos underneath — they're part of the card
-
-## 🎯 Templates by persona
-
-### The OSS Maintainer
-Minimal hero, pinned repos do the talking. Stats card + "currently maintaining" list. Signals: credibility, activity.
-
-### The Job Hunter
-Skills matrix up top, featured projects with live demos, recruiter-friendly summary. Signals: hireable, current.
-
-### The Builder
-What I'm building now / what's shipped. Changelog energy. Signals: momentum.
-
-### The Community Hub
-Links out, curation, resource lists (like this profile's repo showcase). Signals: network value.
-
-## 🧩 Widgets that actually matter
-
-| Widget | Source | Worth it? |
-|---|---|---|
-| Stats card | github-readme-stats | ✅ Instant credibility |
-| Streak | streak-stats.demolab.com | ✅ If you commit daily |
-| Trophies | github-profile-trophy | ⚠️ Fun, noisy |
-| Snake game | Platane/snk | ⚠️ Gimmick, people like it |
-| Visitor count | komarev | ❌ Vanity metric |
-| WakaTime | wakatime badge | ✅ If real data |
-| Recent activity | readme-activity | ✅ Shows aliveness |
-
-## 🚫 Anti-patterns
-
-- **Wall of badges**: >15 tech logos reads as noise, not depth. Curate to your actual stack.
-- **Random anime header**: unless it's your brand, skip.
-- **Auto-generated "about me"** that lists technologies you touched once.
-- **Broken counters**: if a badge 404s, it signals abandonment.
-
----
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
-
-## License
-
-MIT
+[readme-badges](https://github.com/aixisstudio/readme-badges) | [skill-badges](https://github.com/aixisstudio/skill-badges) | [animated-readme](https://github.com/aixisstudio/animated-readme) | [github-profile-templates](https://github.com/aixisstudio/github-profile-templates) | [github-achievements](https://github.com/aixisstudio/github-achievements) | **[Wiretap](https://github.com/aixisstudio/Wiretap)**
